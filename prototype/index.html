@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ghisa prototipo palestra</title>
+<meta name="claude:search" content="Prototipo cliccabile in italiano di un servizio per palestre, simile a Hevy e Hevy Coach. Ogni trainer segue i propri clienti, vede durata delle schede e allenamenti svolti, compone e assegna schede; un account master controlla trainer e clienti di tutta la palestra. Dal lato cliente, in una cornice di telefono, si registrano serie e carichi, con timer di recupero, riepilogo finale, storico e progressi. Interfaccia bianca e blu, dati di esempio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <strong>Ghisa</strong>
+  <nav aria-label="Vista del prototipo">
+    <button data-view="trainer">Trainer</button>
+    <button data-view="cliente">Cliente</button>
+    <button data-view="insieme" class="wide">Affiancati</button>
+  </nav>
+  <span class="note">Prototipo, dati di esempio</span>
+  <button id="reset" class="link">Ripristina</button>
+</header>
+<main id="stage">
+  <section id="trainer" aria-label="Interfaccia trainer"></section>
+  <section id="phone" aria-label="Interfaccia cliente">
+    <label id="who">Telefono di <select id="who-select"></select></label>
+    <div id="device"><div id="client"></div></div>
+  </section>
+</main>
+<div id="modal" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="tip" hidden></div>
+<script src="data.js"></script>
+<script src="ui.js"></script>
+<script src="team.js"></script>
+<script src="trainer.js"></script>
+<script src="client.js"></script>
+<script src="summary.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
